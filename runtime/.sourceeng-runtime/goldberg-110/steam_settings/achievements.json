@@ -1,0 +1,32 @@
+[
+  {
+    "name": "WIN_ROUNDS_LOW",
+    "displayName": "Win rounds",
+    "description": "",
+    "hidden": "0"
+  },
+  {
+    "name": "WIN_ROUNDS_MED",
+    "displayName": "Win rounds",
+    "description": "",
+    "hidden": "0"
+  },
+  {
+    "name": "KILL_ENEMY_LOW",
+    "displayName": "Kill enemies",
+    "description": "",
+    "hidden": "0"
+  },
+  {
+    "name": "BOMB_PLANT_LOW",
+    "displayName": "Plant the bomb",
+    "description": "",
+    "hidden": "0"
+  },
+  {
+    "name": "BOMB_DEFUSE_LOW",
+    "displayName": "Defuse the bomb",
+    "description": "",
+    "hidden": "0"
+  }
+]
