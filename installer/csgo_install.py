@@ -6,7 +6,7 @@ Runs on the player's PC or Mac, Python 3.8+, standard library only:
   2. runs SteamCMD to download CS:GO (Linux, version 1.38.8.1).
      The player types the Steam password and Steam Guard code into SteamCMD itself; this script never sees them;
   3. checks the files (steam.inf, whole VPKs, Linux libraries);
-  4. uploads the game to /data/csgo_13873 on the PS4 over GoldHEN's FTP, then the port's runtime files.
+  4. uploads the game to /data/csgo on the PS4 over GoldHEN's FTP, then the port's runtime files.
 
   python3 csgo_install.py
   python3 csgo_install.py --ps4 192.168.1.50 --steam-user NAME
@@ -23,7 +23,7 @@ STEAMCMD_URL = {
 
 APP_ID = 4465480
 TITLE = 'CS:GO for PS4'
-REMOTE_ROOT = '/data/csgo_13873'
+REMOTE_ROOT = '/data/csgo'
 FTP_PORT = 2121
 PATCH_VERSION = '1.38.8.1'
 STEAM_INF = {

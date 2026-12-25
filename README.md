@@ -71,10 +71,10 @@ You can do the same by hand.
 In the end the console must have this:
 
 ```
-/data/csgo_13873/bin          ← CS:GO Linux libraries
-/data/csgo_13873/csgo         ← maps, models, sounds, game libraries
-/data/csgo_13873/platform     ← CS:GO
-/data/csgo_13873/chrome.pak   ← CS:GO
+/data/csgo/bin          ← CS:GO Linux libraries
+/data/csgo/csgo         ← maps, models, sounds, game libraries
+/data/csgo/platform     ← CS:GO
+/data/csgo/chrome.pak   ← CS:GO
 ```
 
 plus the port runtime from the `runtime` folder of this repository, copied on top of the same tree.
@@ -106,15 +106,17 @@ Steam on Windows downloads the Windows files. Use **SteamCMD**, Valve's official
    * Host: the PS4's IP address
    * Port: `2121`
    * No user name or password.
-4. Go to `/data/` and create a folder named **`csgo_13873`**.
-5. Upload `bin`, `csgo`, `platform` and `chrome.pak` from `C:\csgo_linux` into `/data/csgo_13873/`.
-6. Upload the contents of this repository's `runtime` folder into `/data/csgo_13873/` as well, keeping the same paths (`bin/linux64/…`, `csgo/cfg/ps4pad.cfg`, `.sourceeng-runtime/…`).
+4. Go to `/data/` and create a folder named **`csgo`**.
+5. Upload `bin`, `csgo`, `platform` and `chrome.pak` from `C:\csgo_linux` into `/data/csgo/`.
+6. Upload the contents of this repository's `runtime` folder into `/data/csgo/` as well, keeping the same paths (`bin/linux64/…`, `csgo/cfg/ps4pad.cfg`, `.sourceeng-runtime/…`).
 
    This is tens of gigabytes. Wait until FileZilla reports that every transfer finished.
 
-**Prefer USB?** FTP is not required: the game only needs the files in `/data/csgo_13873/`, however they get there.
+If an earlier install put the files in `/data/csgo_13873`, move that folder to `/data/csgo`, or run the installer again.
+
+**Prefer USB?** FTP is not required: the game only needs the files in `/data/csgo/`, however they get there.
 Copy them to a USB stick (FAT32 or exFAT), plug it into the PS4 and use a homebrew file manager (for example
-Itemzflow) to copy them from `/mnt/usb0/` into `/data/csgo_13873/`, keeping the same folder names. The game cannot
+Itemzflow) to copy them from `/mnt/usb0/` into `/data/csgo/`, keeping the same folder names. The game cannot
 run straight from the USB stick. The installer from *The easy way* always uploads over FTP.
 
 ### Step 4. Play
